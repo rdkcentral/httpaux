@@ -14,10 +14,10 @@ import (
 	"testing"
 	"time"
 
+	"github.com/rdkcentral/httpaux/httpmock"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/suite"
-	"github.com/rdkcentral/httpaux/httpmock"
 )
 
 type ClientTestSuite struct {

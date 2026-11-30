@@ -10,8 +10,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/stretchr/testify/suite"
 	"github.com/rdkcentral/httpaux"
+	"github.com/stretchr/testify/suite"
 )
 
 type enrichedPanicValue struct {

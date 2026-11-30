@@ -9,9 +9,9 @@ import (
 	"net/http/httptest"
 	"testing"
 
+	"github.com/rdkcentral/httpaux/httpmock"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/suite"
-	"github.com/rdkcentral/httpaux/httpmock"
 )
 
 func TestCloseIdlerFunc(t *testing.T) {
