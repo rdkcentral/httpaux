@@ -11,8 +11,8 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/suite"
-	"github.com/xmidt-org/httpaux"
-	"github.com/xmidt-org/httpaux/roundtrip"
+	"github.com/rdkcentral/httpaux"
+	"github.com/rdkcentral/httpaux/roundtrip"
 )
 
 type ServerTestSuite struct {

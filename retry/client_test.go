@@ -17,7 +17,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/suite"
-	"github.com/xmidt-org/httpaux/httpmock"
+	"github.com/rdkcentral/httpaux/httpmock"
 )
 
 type ClientTestSuite struct {

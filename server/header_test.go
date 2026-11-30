@@ -10,7 +10,7 @@ import (
 
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/xmidt-org/httpaux"
+	"github.com/rdkcentral/httpaux"
 )
 
 func TestHeader(t *testing.T) {

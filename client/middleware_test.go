@@ -13,7 +13,7 @@ import (
 
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/suite"
-	"github.com/xmidt-org/httpaux"
+	"github.com/rdkcentral/httpaux"
 )
 
 func TestFunc(t *testing.T) {

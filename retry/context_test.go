@@ -10,7 +10,7 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/suite"
-	"github.com/xmidt-org/httpaux/httpmock"
+	"github.com/rdkcentral/httpaux/httpmock"
 )
 
 type StateTestSuite struct {

@@ -7,7 +7,7 @@ import (
 	"context"
 	"net/http"
 
-	"github.com/xmidt-org/httpaux"
+	"github.com/rdkcentral/httpaux"
 )
 
 // State is the current state of a retry operation.  Instances

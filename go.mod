@@ -1,4 +1,4 @@
-module github.com/xmidt-org/httpaux
+module github.com/rdkcentral/httpaux
 
 go 1.24
 

@@ -6,7 +6,7 @@ package client
 import (
 	"net/http"
 
-	"github.com/xmidt-org/httpaux"
+	"github.com/rdkcentral/httpaux"
 )
 
 // Func is an HTTP client function type

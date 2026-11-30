@@ -12,7 +12,7 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/suite"
-	"github.com/xmidt-org/httpaux/erraux"
+	"github.com/rdkcentral/httpaux/erraux"
 )
 
 type CheckTestSuite struct {
