@@ -9,7 +9,7 @@ import (
 	"net/http"
 	"runtime/debug"
 
-	"github.com/xmidt-org/httpaux"
+	"github.com/rdkcentral/httpaux"
 )
 
 // OnRecover is a callback that receives information about a recovery object.

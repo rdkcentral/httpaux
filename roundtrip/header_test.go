@@ -8,10 +8,10 @@ import (
 	"net/http"
 	"testing"
 
+	"github.com/rdkcentral/httpaux"
+	"github.com/rdkcentral/httpaux/httpmock"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/xmidt-org/httpaux"
-	"github.com/xmidt-org/httpaux/httpmock"
 )
 
 func TestHeader(t *testing.T) {

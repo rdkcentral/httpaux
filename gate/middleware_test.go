@@ -10,9 +10,9 @@ import (
 	"net/http/httptest"
 	"testing"
 
+	"github.com/rdkcentral/httpaux"
+	"github.com/rdkcentral/httpaux/roundtrip"
 	"github.com/stretchr/testify/suite"
-	"github.com/xmidt-org/httpaux"
-	"github.com/xmidt-org/httpaux/roundtrip"
 )
 
 type ServerTestSuite struct {

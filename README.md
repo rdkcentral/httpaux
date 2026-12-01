@@ -2,11 +2,15 @@
 
 The missing functionality from `net/http`
 
-[![Build Status](https://github.com/xmidt-org/httpaux/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/httpaux/actions/workflows/ci.yml)
-[![codecov.io](http://codecov.io/github/xmidt-org/httpaux/coverage.svg?branch=main)](http://codecov.io/github/xmidt-org/httpaux?branch=main)
-[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/httpaux/blob/main/LICENSE)
-[![GitHub Release](https://img.shields.io/github/release/xmidt-org/httpaux.svg)](https://github.com/xmidt-org/httpaux/releases)
-[![GoDoc](https://pkg.go.dev/badge/github.com/xmidt-org/httpaux)](https://pkg.go.dev/github.com/xmidt-org/httpaux)
+[![Build Status](https://github.com/rdkcentral/httpaux/actions/workflows/ci.yml/badge.svg)](https://github.com/rdkcentral/httpaux/actions/workflows/ci.yml)
+[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/rdkcentral/httpaux/blob/main/LICENSE)
+[![GitHub Release](https://img.shields.io/github/release/rdkcentral/httpaux.svg)](https://github.com/rdkcentral/httpaux/releases)
+[![GoDoc](https://pkg.go.dev/badge/github.com/rdkcentral/httpaux)](https://pkg.go.dev/github.com/rdkcentral/httpaux)
+
+> [!NOTE]
+> This repository moved from [xmidt-org/httpaux](https://github.com/xmidt-org/httpaux).
+> The Go module path is now `github.com/rdkcentral/httpaux`. To migrate, change
+> imports of `github.com/xmidt-org/httpaux` to `github.com/rdkcentral/httpaux`.
 
 ## Summary
 
@@ -39,7 +43,7 @@ By participating, you agree to this Code.
 ## Install
 
 ```sh
-go get github.com/xmidt-org/httpaux
+go get github.com/rdkcentral/httpaux
 ```
 
 Requires Go 1.24 or later.

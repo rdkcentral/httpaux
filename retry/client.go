@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/xmidt-org/httpaux"
+	"github.com/rdkcentral/httpaux"
 )
 
 // GetBodyError indicates that http.Request.GetBody returned an error.  Retries

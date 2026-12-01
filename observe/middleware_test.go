@@ -8,8 +8,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
+	"github.com/rdkcentral/httpaux"
 	"github.com/stretchr/testify/suite"
-	"github.com/xmidt-org/httpaux"
 )
 
 type ThenTestSuite struct {

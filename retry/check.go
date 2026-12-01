@@ -8,7 +8,7 @@ import (
 	"errors"
 	"net/http"
 
-	"github.com/xmidt-org/httpaux/erraux"
+	"github.com/rdkcentral/httpaux/erraux"
 )
 
 // Check is a predicate type used to determine if a result from http.Client.Do

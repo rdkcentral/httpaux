@@ -6,7 +6,7 @@ package client
 import (
 	"net/http"
 
-	"github.com/xmidt-org/httpaux"
+	"github.com/rdkcentral/httpaux"
 )
 
 // Header adds a middleware Constructor that uses a closure to modify

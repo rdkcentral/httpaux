@@ -9,8 +9,8 @@ import (
 	"net/http"
 	"testing"
 
+	"github.com/rdkcentral/httpaux/httpmock"
 	"github.com/stretchr/testify/suite"
-	"github.com/xmidt-org/httpaux/httpmock"
 )
 
 type StateTestSuite struct {

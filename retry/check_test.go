@@ -11,8 +11,8 @@ import (
 	"strconv"
 	"testing"
 
+	"github.com/rdkcentral/httpaux/erraux"
 	"github.com/stretchr/testify/suite"
-	"github.com/xmidt-org/httpaux/erraux"
 )
 
 type CheckTestSuite struct {
